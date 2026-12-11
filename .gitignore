@@ -1,0 +1,7 @@
+transactions.csv
+*.xlsx
+*.zip
+.pbi/
+*.pbix
+
+!RetailRetention-PowerBI.zip

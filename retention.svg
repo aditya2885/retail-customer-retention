@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 475" role="img" aria-labelledby="title"><title id="title">Cumulative repeat purchase rates by cohort</title><rect width="850" height="475" fill="#fafcfb"/><g font-family="Segoe UI,Arial" fill="#173d35">
+<text x="24" y="38" font-size="24" font-weight="700">When do retail customers buy again?</text>
+<text x="24" y="64" font-size="14">Share of each monthly cohort with a second purchase by each horizon</text>
+<text x="25" y="106" font-size="14" font-weight="600">First purchase</text>
+<text x="165" y="106" font-size="14" font-weight="600">Customers</text>
+<text x="275" y="106" font-size="14" font-weight="600">By day 30</text>
+<text x="404" y="106" font-size="14" font-weight="600">By day 60</text>
+<text x="534" y="106" font-size="14" font-weight="600">By day 90</text>
+<text x="680" y="106" font-size="14" font-weight="600">90-day net revenue</text>
+<rect x="267" y="115" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="396" y="115" width="112" height="30" rx="4" fill="#2e957d"/>
+<rect x="526" y="115" width="112" height="30" rx="4" fill="#2e957d"/>
+<text x="25" y="134" font-size="15">2010-12</text>
+<text x="165" y="134" font-size="15">885</text>
+<text x="275" y="134" font-size="15">34.9%</text>
+<text x="404" y="134" font-size="15">52.0%</text>
+<text x="534" y="134" font-size="15">59.4%</text>
+<text x="680" y="134" font-size="15">£1,095,970</text>
+<rect x="267" y="150" width="112" height="30" rx="4" fill="#a5d8c5"/>
+<rect x="396" y="150" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="526" y="150" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="169" font-size="15">2011-01</text>
+<text x="165" y="169" font-size="15">417</text>
+<text x="275" y="169" font-size="15">20.1%</text>
+<text x="404" y="169" font-size="15">36.2%</text>
+<text x="534" y="169" font-size="15">48.4%</text>
+<text x="680" y="169" font-size="15">£350,591</text>
+<rect x="267" y="185" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="185" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="526" y="185" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="204" font-size="15">2011-02</text>
+<text x="165" y="204" font-size="15">380</text>
+<text x="275" y="204" font-size="15">15.8%</text>
+<text x="404" y="204" font-size="15">31.6%</text>
+<text x="534" y="204" font-size="15">43.9%</text>
+<text x="680" y="204" font-size="15">£244,835</text>
+<rect x="267" y="220" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="220" width="112" height="30" rx="4" fill="#a5d8c5"/>
+<rect x="526" y="220" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="239" font-size="15">2011-03</text>
+<text x="165" y="239" font-size="15">452</text>
+<text x="275" y="239" font-size="15">16.6%</text>
+<text x="404" y="239" font-size="15">28.8%</text>
+<text x="534" y="239" font-size="15">41.8%</text>
+<text x="680" y="239" font-size="15">£298,058</text>
+<rect x="267" y="255" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="255" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="526" y="255" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="274" font-size="15">2011-04</text>
+<text x="165" y="274" font-size="15">300</text>
+<text x="275" y="274" font-size="15">16.0%</text>
+<text x="404" y="274" font-size="15">35.0%</text>
+<text x="534" y="274" font-size="15">41.7%</text>
+<text x="680" y="274" font-size="15">£181,199</text>
+<rect x="267" y="290" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="290" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="526" y="290" width="112" height="30" rx="4" fill="#79c4aa"/>
+<text x="25" y="309" font-size="15">2011-05</text>
+<text x="165" y="309" font-size="15">284</text>
+<text x="275" y="309" font-size="15">18.0%</text>
+<text x="404" y="309" font-size="15">32.0%</text>
+<text x="534" y="309" font-size="15">38.4%</text>
+<text x="680" y="309" font-size="15">£164,183</text>
+<rect x="267" y="325" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="325" width="112" height="30" rx="4" fill="#a5d8c5"/>
+<rect x="526" y="325" width="112" height="30" rx="4" fill="#79c4aa"/>
+<text x="25" y="344" font-size="15">2011-06</text>
+<text x="165" y="344" font-size="15">242</text>
+<text x="275" y="344" font-size="15">16.9%</text>
+<text x="404" y="344" font-size="15">27.7%</text>
+<text x="534" y="344" font-size="15">38.4%</text>
+<text x="680" y="344" font-size="15">£129,950</text>
+<rect x="267" y="360" width="112" height="30" rx="4" fill="#a5d8c5"/>
+<rect x="396" y="360" width="112" height="30" rx="4" fill="#79c4aa"/>
+<rect x="526" y="360" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="379" font-size="15">2011-07</text>
+<text x="165" y="379" font-size="15">188</text>
+<text x="275" y="379" font-size="15">21.3%</text>
+<text x="404" y="379" font-size="15">35.1%</text>
+<text x="534" y="379" font-size="15">43.1%</text>
+<text x="680" y="379" font-size="15">£107,906</text>
+<rect x="267" y="395" width="112" height="30" rx="4" fill="#cce9dd"/>
+<rect x="396" y="395" width="112" height="30" rx="4" fill="#a5d8c5"/>
+<rect x="526" y="395" width="112" height="30" rx="4" fill="#52ad91"/>
+<text x="25" y="414" font-size="15">2011-08</text>
+<text x="165" y="414" font-size="15">169</text>
+<text x="275" y="414" font-size="15">14.8%</text>
+<text x="404" y="414" font-size="15">29.0%</text>
+<text x="534" y="414" font-size="15">46.2%</text>
+<text x="680" y="414" font-size="15">£160,637</text>
+<text x="24" y="455" font-size="12">UCI Online Retail · Complete acquisition cohorts · Revenue includes signed credits</text></g></svg>
